@@ -1,0 +1,343 @@
+{
+ "generated_at": "2026-12-08T20:59:41+0800",
+ "elapsed_s": 298.3,
+ "sources_crawled": 6244,
+ "urls_seen": 7553,
+ "sites_total": 7196,
+ "sites_alive": 2282,
+ "sites_dead": 2504,
+ "sites_unknown": 2410,
+ "by_type": {
+  "3": 5080,
+  "1": 1408,
+  "0": 392,
+  "4": 216,
+  "5": 65,
+  "6": 19,
+  "8": 13,
+  "2": 2,
+  "-1": 1
+ },
+ "by_type_name": {
+  "csp爬虫": 5080,
+  "json采集": 1408,
+  "xml采集": 392,
+  "csp接口": 216,
+  "json扩展": 65,
+  "xml扩展": 19,
+  "xml聚合": 13,
+  "xml自定义": 2,
+  "type-1": 1
+ },
+ "parses": 200,
+ "lives": 45468,
+ "top_hosts": [
+  [
+   "gh-proxy.org",
+   700
+  ],
+  [
+   "raw.githubusercontent.com",
+   175
+  ],
+  [
+   "gh-proxy.com",
+   136
+  ],
+  [
+   "catbox.n13.club",
+   77
+  ],
+  [
+   "127.0.0.1",
+   69
+  ],
+  [
+   "clun.top",
+   68
+  ],
+  [
+   "ghfast.top",
+   66
+  ],
+  [
+   "tvrss.huawuhen.store",
+   54
+  ],
+  [
+   "mpimg.cn",
+   46
+  ],
+  [
+   "ghproxy.net",
+   45
+  ]
+ ],
+ "probe": {
+  "alive": 2494,
+  "dead": 2737,
+  "unknown": 2436
+ },
+ "spider": {
+  "chosen": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+  "strict_dropped": 2882,
+  "report": [
+   {
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+    "refs": 1618,
+    "ok": true,
+    "size": 2684075,
+    "dex": 1,
+    "classes_found": 125,
+    "coverage": 0.055
+   },
+   {
+    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+    "refs": 598,
+    "ok": true,
+    "size": 2684075,
+    "dex": 1,
+    "classes_found": 125,
+    "coverage": 0.055
+   },
+   {
+    "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+    "refs": 550,
+    "ok": true,
+    "size": 2684075,
+    "dex": 1,
+    "classes_found": 125,
+    "coverage": 0.055
+   },
+   {
+    "url": "https://ghfast.top/https://raw.githubusercontent.com/dql521/TVBox/main/assets/30eaaa92_pg.jar",
+    "refs": 472,
+    "ok": true,
+    "size": 2684075,
+    "dex": 1,
+    "classes_found": 125,
+    "coverage": 0.055
+   },
+   {
+    "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/spider.jar",
+    "refs": 760,
+    "ok": true,
+    "size": 1777940,
+    "dex": 1,
+    "classes_found": 122,
+    "coverage": 0.054
+   },
+   {
+    "url": "https://gitee.com/starlinkapi/jar/raw/master/jar/new.jar",
+    "refs": 620,
+    "ok": true,
+    "size": 2097556,
+    "dex": 1,
+    "classes_found": 110,
+    "coverage": 0.049
+   },
+   {
+    "url": "https://ghfast.top/https://raw.githubusercontent.com/dql521/TVBox/main/assets/58f691e3_spider.jar",
+    "refs": 536,
+    "ok": true,
+    "size": 1859860,
+    "dex": 1,
+    "classes_found": 104,
+    "coverage": 0.046
+   },
+   {
+    "url": "https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar",
+    "refs": 624,
+    "ok": true,
+    "size": 1937792,
+    "dex": 1,
+    "classes_found": 97,
+    "coverage": 0.043
+   },
+   {
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar",
+    "refs": 624,
+    "ok": true,
+    "size": 1937792,
+    "dex": 1,
+    "classes_found": 97,
+    "coverage": 0.043
+   },
+   {
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xzwei528/qixia/main/qixia.jar",
+    "refs": 763,
+    "ok": true,
+    "size": 1134868,
+    "dex": 1,
+    "classes_found": 88,
+    "coverage": 0.039
+   },
+   {
+    "url": "https://gh-proxy.com/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar",
+    "refs": 512,
+    "ok": true,
+    "size": 685892,
+    "dex": 1,
+    "classes_found": 45,
+    "coverage": 0.02
+   },
+   {
+    "url": "https://ghfast.top/https://raw.githubusercontent.com/dql521/TVBox/main/assets/e800c0f8_yqx.jar",
+    "refs": 348,
+    "ok": true,
+    "size": 671316,
+    "dex": 1,
+    "classes_found": 41,
+    "coverage": 0.018
+   },
+   {
+    "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
+    "refs": 1328,
+    "ok": true,
+    "size": 1107247,
+    "dex": 1,
+    "classes_found": 39,
+    "coverage": 0.017
+   },
+   {
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/HeChengChaXiu.jar",
+    "refs": 496,
+    "ok": true,
+    "size": 696542,
+    "dex": 1,
+    "classes_found": 38,
+    "coverage": 0.017
+   },
+   {
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+    "refs": 392,
+    "ok": true,
+    "size": 493982,
+    "dex": 1,
+    "classes_found": 34,
+    "coverage": 0.015
+   },
+   {
+    "url": "https://raw.githubusercontent.com/jar/pg.jar",
+    "refs": 1060,
+    "ok": false,
+    "err": "http-404",
+    "size": 14
+   },
+   {
+    "url": "https://ghfast.top/https://raw.githubusercontent.com/nzsm/tvbox-server/main/jar/spider.jar",
+    "refs": 789,
+    "ok": false,
+    "err": "http-404",
+    "size": 14
+   },
+   {
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/nzsm/tvbox-server/main/jar/spider.jar",
+    "refs": 729,
+    "ok": false,
+    "err": "http-404",
+    "size": 14
+   },
+   {
+    "url": "https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar",
+    "refs": 624,
+    "ok": false,
+    "err": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "size": 0
+   },
+   {
+    "url": "https://gcore.jsdelivr.net/gh/dql521/TVBox@main/assets/58f691e3_spider.jar",
+    "refs": 536,
+    "ok": false,
+    "err": "http-403",
+    "size": 9
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/dql521/TVBox@main/assets/58f691e3_spider.jar",
+    "refs": 536,
+    "ok": false,
+    "err": "http-403",
+    "size": 9
+   },
+   {
+    "url": "https://daili.korice.eu.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/pg.jar",
+    "refs": 525,
+    "ok": false,
+    "err": "ReadTimeout: HTTPSConnectionPool(host='daili.korice.eu.org', port=443): Read timed out. (read timeout=8.0)",
+    "size": 0
+   },
+   {
+    "url": "https://daili.korice.eu.org/https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/8310f2998309365ada002f8ca498744d5c5b83f0/%E7%BA%AF%E7%A6%8F%E5%88%A9/jar/xyq.jar",
+    "refs": 511,
+    "ok": false,
+    "err": "ReadTimeout: HTTPSConnectionPool(host='daili.korice.eu.org', port=443): Read timed out. (read timeout=8.0)",
+    "size": 0
+   },
+   {
+    "url": "https://daili.korice.eu.org/https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/8310f2998309365ada002f8ca498744d5c5b83f0/%E7%BA%AF%E7%A6%8F%E5%88%A9/jar/xyqxbpq.jar",
+    "refs": 490,
+    "ok": false,
+    "err": "ReadTimeout: HTTPSConnectionPool(host='daili.korice.eu.org', port=443): Read timed out. (read timeout=8.0)",
+    "size": 0
+   },
+   {
+    "url": "https://gcore.jsdelivr.net/gh/dql521/TVBox@main/assets/30eaaa92_pg.jar",
+    "refs": 472,
+    "ok": false,
+    "err": "http-403",
+    "size": 9
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/dql521/TVBox@main/assets/30eaaa92_pg.jar",
+    "refs": 472,
+    "ok": false,
+    "err": "http-403",
+    "size": 9
+   },
+   {
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhourenjing/tvbox-conf/main/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+    "refs": 460,
+    "ok": false,
+    "err": "http-404",
+    "size": 14
+   },
+   {
+    "url": "https://ghf.xn--eqrr82bzpe.top/https://raw.githubusercontent.com/sqspot/tac/main/Xymz.jar",
+    "refs": 399,
+    "ok": false,
+    "err": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "size": 0
+   },
+   {
+    "url": "https://gcore.jsdelivr.net/gh/dql521/TVBox@main/assets/e800c0f8_yqx.jar",
+    "refs": 348,
+    "ok": false,
+    "err": "http-403",
+    "size": 9
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/dql521/TVBox@main/assets/e800c0f8_yqx.jar",
+    "refs": 348,
+    "ok": false,
+    "err": "http-403",
+    "size": 9
+   }
+  ]
+ },
+ "dup": {
+  "total": 613424,
+  "unique_by_backend": 69494,
+  "unique_by_exact": 73844,
+  "unique_by_key": 38827,
+  "unique_by_name": 56247,
+  "unique_by_signature": 186812,
+  "dup_rate_backend": 0.8867,
+  "dup_rate_key": 0.9367,
+  "names_fixed": 2367,
+  "keys_fixed": 2097
+ },
+ "raw_sites": 613424,
+ "sites_full": 68471,
+ "sites_main": 4564,
+ "channel_groups": 508
+}
