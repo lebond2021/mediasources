@@ -1,0 +1,68 @@
+{
+ "probed": 30,
+ "playlists": 10,
+ "channels_merged": 7067,
+ "kept": 11,
+ "top": [
+  {
+   "name": "live",
+   "url": "https://epg.pw/test_channels.m3u",
+   "channels": 2101,
+   "ratio": 0.0
+  },
+  {
+   "name": "Guovin",
+   "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+   "channels": 1616,
+   "ratio": 0.0
+  },
+  {
+   "name": "虎牙一起看",
+   "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+   "channels": 1120,
+   "ratio": 0.0
+  },
+  {
+   "name": "斗鱼一起看",
+   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+   "channels": 923,
+   "ratio": 0.0
+  },
+  {
+   "name": "YY轮播",
+   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+   "channels": 528,
+   "ratio": 0.0
+  },
+  {
+   "name": "B站直播",
+   "url": "https://sub.ottiptv.cc/bililive.m3u",
+   "channels": 518,
+   "ratio": 0.0
+  },
+  {
+   "name": "综合",
+   "url": "http://193.123.86.190:14888/TV/iptv.php",
+   "channels": 188,
+   "ratio": 0.0
+  },
+  {
+   "name": "咪咕直播",
+   "url": "http://www.52top.com.cn:678/downloads/migu.txt",
+   "channels": 124,
+   "ratio": 0.0
+  },
+  {
+   "name": "Kimentanm",
+   "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+   "channels": 119,
+   "ratio": 0.0
+  },
+  {
+   "name": "有效期27年7月",
+   "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
+   "channels": 51,
+   "ratio": 0.0
+  }
+ ]
+}
